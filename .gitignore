@@ -1,3 +1,14 @@
 ﻿.obsidian/workspace.json
 .obsidian/workspace-mobile.json
 Plugin data/
+
+.obsidian/cache/
+.trash/
+.DS_Store
+Thumbs.db
+
+# Obsidian 当前界面状态
+.obsidian/workspace.json
+
+# 如果你还会在手机上使用同一个 vault，也可以一并忽略
+.obsidian/workspace-mobile.json
