@@ -4,7 +4,7 @@
   "strictLineBreaks": true,
   "alwaysUpdateLinks": true,
   "promptDelete": false,
-  "attachmentFolderPath": "99_assets/{{noteFileName}}.assets",
+  "attachmentFolderPath": "99_assets",
   "useMarkdownLinks": true,
   "pdfExportSettings": {
     "includeName": true,
